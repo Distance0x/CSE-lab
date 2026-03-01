@@ -1,0 +1,42 @@
+Running tests...
+Test project /home/stu/chfs/build
+      Start  1: RaftTestPart1.LeaderElection
+ 1/18 Test  #1: RaftTestPart1.LeaderElection ......   Passed    0.90 sec
+      Start  2: RaftTestPart1.ReElection
+ 2/18 Test  #2: RaftTestPart1.ReElection ..........   Passed    4.92 sec
+      Start  3: RaftTestPart2.BasicAgree
+ 3/18 Test  #3: RaftTestPart2.BasicAgree ..........   Passed    0.76 sec
+      Start  4: RaftTestPart2.FailAgreement
+ 4/18 Test  #4: RaftTestPart2.FailAgreement .......   Passed    3.85 sec
+      Start  5: RaftTestPart2.FailNoAgreement
+ 5/18 Test  #5: RaftTestPart2.FailNoAgreement .....   Passed    4.35 sec
+      Start  6: RaftTestPart2.ConcurrentStarts
+ 6/18 Test  #6: RaftTestPart2.ConcurrentStarts ....   Passed    1.30 sec
+      Start  7: RaftTestPart2.Rejoin
+ 7/18 Test  #7: RaftTestPart2.Rejoin ..............   Passed    4.00 sec
+      Start  8: RaftTestPart2.Backup
+ 8/18 Test  #8: RaftTestPart2.Backup ..............   Passed   15.04 sec
+      Start  9: RaftTestPart2.RpcCount
+ 9/18 Test  #9: RaftTestPart2.RpcCount ............   Passed    2.35 sec
+      Start 10: RaftTestPart3.BasicPersist
+10/18 Test #10: RaftTestPart3.BasicPersist ........   Passed    8.08 sec
+      Start 11: RaftTestPart3.MorePersistence
+11/18 Test #11: RaftTestPart3.MorePersistence .....   Passed   26.74 sec
+      Start 12: RaftTestPart3.Persist3
+12/18 Test #12: RaftTestPart3.Persist3 ............   Passed    3.28 sec
+      Start 13: RaftTestPart3.UnreliableAgree
+13/18 Test #13: RaftTestPart3.UnreliableAgree .....   Passed    4.34 sec
+      Start 14: RaftTestPart3.Figure8
+14/18 Test #14: RaftTestPart3.Figure8 .............   Passed  241.12 sec
+      Start 15: RaftTestPart3.UnreliableFigure8
+15/18 Test #15: RaftTestPart3.UnreliableFigure8 ...   Passed   40.73 sec
+      Start 16: RaftTestPart4.BasicSnapshot
+16/18 Test #16: RaftTestPart4.BasicSnapshot .......   Passed   15.84 sec
+      Start 17: RaftTestPart4.RestoreSnapshot
+17/18 Test #17: RaftTestPart4.RestoreSnapshot .....   Passed   14.92 sec
+      Start 18: RaftTestPart4.OverrideSnapshot
+18/18 Test #18: RaftTestPart4.OverrideSnapshot ....   Passed   10.09 sec
+
+100% tests passed, 0 tests failed out of 18
+
+Total Test time (real) = 403.02 sec
